@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: ${DB_PASS}
+    url: jdbc:mysql://localhost:8083/db_kc
+    username: kc

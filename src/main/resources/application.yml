@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: ets-api
+  jpa:
+    database-platform: org.hibernate.dialect.MySQL5InnoDBDialect
+  profiles:
+    active: dev
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
